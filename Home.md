@@ -35,7 +35,7 @@ To install and run the PHP Terminal on your local machine, follow these steps:
 1. Clone the repository to your local machine:
 
    ```bash
-   git clone https://github.com/labKnowledge/terminal_php.git
+   git clone https://github.com/labKnowledge/PHP-Terminal.git
    ```
 
 2. Navigate to the project directory:
@@ -84,7 +84,7 @@ We welcome contributions to the PHP Terminal! If you find any bugs or want to ad
 
 ## License
 
-The PHP Terminal is open-source and available under the [MIT License](https://github.com/labKnowledge/terminal_php.git).
+The PHP Terminal is open-source and available under the [MIT License](https://github.com/labKnowledge/PHP-Terminal.git).
 
 ## Contact
 
