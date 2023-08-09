@@ -18,65 +18,67 @@ The PHP Terminal is a web-based application that enables developers to send comm
 
 ## Features
 
-- **Web-Based Terminal**: Interact with the server and send commands directly from your web browser.
-
+- **Web-Based Command Sender**: Interact with the server and send commands directly from your web browser.
 - **Password Protection**: The terminal access is password-protected to ensure security.
-
 - **Command History**: Developers can easily refer to previous commands sent.
-
 - **Font Customization**: Customize the terminal font to suit your preferences.
-
 - **Secure Communication**: The application employs encryption and secure communication practices to protect sensitive data.
 
 ## Installation
 
-To install and run the PHP Terminal on your local machine, follow these steps:
-
 1. Clone the repository to your local machine:
 
    ```bash
-   git clone https://github.com/labKnowledge/PHP-Terminal.git
+   git clone [https://github.com/labKnowledge/PHP-Terminal.git](https://github.com/labKnowledge/PHP-Terminal.git)
    ```
 
-2. Navigate to the project directory:
+2. You can dump this one-file project in any working directory of your server. 
 
-   ```bash
-   cp terminal.php
-   ```
+3. The project is written in PHP and shell. 
 
-3. Make sure you have PHP installed on your server. If not, download and install it from the official PHP website.
-
-4. Start a local PHP server:
-
-   ```bash
-   php -S localhost:8000/terminal.php
-   ```
-
-5. Open your web browser and access the application at [http://localhost:8000](http://localhost:8000).
+4. Open your web browser and access the application at [http://your.addres.whatever/terminal.php](http://your.addres.whatever/terminal.php).
 
 ## Usage
 
-1. Upon accessing the application, Enter the correct password to proceed.
+1. Upon accessing the application, you will land on the black background and white text.
+   
+2. Default username is terminator and default passoword is lolipop. to enter this on terminal type 
 
-```bash 
-user:terminator, pass:lolipop
-```
+   ```bash 
+   login 
+   ```
+   press enter. You will be asked the user name 
 
-2. In the terminal, you can start sending commands to the server. Type your command and press the "Enter" key to execute it.
+     ```bash 
+   terminator 
+   ```
+   press enter. You will be asked the password 
 
-3. To view the command history, use the arrow keys (up and down) to navigate through previous commands.
+     ```bash 
+   lolipop 
+   ```
+   Upon successful login, you must update your password immediately 
 
-4. To change the terminal font, click on the **ctrl +** or **ctrl -** button, and you will be able to customize the font settings.
+   Do the following: type 
 
-## Security
+   ```bash 
+   update 
+   ```
+   press enter. You will be asked the user name 
 
-The PHP Terminal takes security seriously. Here are some of the security measures implemented:
+     ```bash 
+   terminator 
+   ```
+   press enter. You will be asked the password 
 
-- **Password Protection**: The application requires a password to access the terminal, preventing unauthorized access.
+     ```bash 
+   Type any password Of Your Choice  
+   ```
+3. Ready to enjoy the power of PHP Terminal. In the terminal, you can start executing different command to the server. Type your command and press the "Enter" key to execute it.
 
-- **Secure Communication**: All communication between the web browser and the server is encrypted to protect sensitive data.
+4. To view the command history, use the arrow keys (up and down) to navigate through commands history.
 
-- **Input Sanitization**: User input is thoroughly sanitized to prevent any potential security vulnerabilities.
+5. You can customize the terminal font by clicking on **ctrl +** or **ctrl -** and enlarging or decreasing the font.
 
 ## Contribution
 
